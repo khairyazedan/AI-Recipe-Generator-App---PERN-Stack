@@ -1,0 +1,30 @@
+# Dependencies
+client/node_modules
+server/node_modules
+node_modules
+
+# Environment variables
+client/.env
+server/.env
+.env
+
+# Build output
+client/dist
+server/dist
+client/build
+server/build
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode
+.idea
+
+#files
+*.docx
