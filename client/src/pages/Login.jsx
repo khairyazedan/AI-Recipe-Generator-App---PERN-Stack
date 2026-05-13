@@ -8,7 +8,7 @@ import toast from "react-hot-toast";
 
 const Login = () => {
   const navigate = useNavigate();
-
+  
   const Schema = z
     .object({
       email: z.email(),

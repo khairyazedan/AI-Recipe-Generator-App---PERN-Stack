@@ -17,7 +17,7 @@ const SignUp = () => {
     .refine((data) => data.password === data.confirmPassword, {
       message: "Passwords do no match",
       path: ["confirmPassword"],
-    });
+    }); 
   const {
     register,
     handleSubmit,
